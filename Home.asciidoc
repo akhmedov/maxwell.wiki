@@ -1,3 +1,0 @@
-Welcome to the maxwell wiki!
-
-latexmath:[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
